@@ -1,0 +1,26 @@
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.sublime-workspace
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.old
+*.log
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Archives
+*.zip
+*.rar
+*.7z
